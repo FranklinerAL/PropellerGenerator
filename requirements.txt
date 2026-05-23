@@ -1,0 +1,10 @@
+joblib==1.1.0
+matplotlib==3.5.2
+numpy==1.23.1
+openai==2.38.0
+pandas==1.4.3
+PyQt5==5.15.11
+PyQt5_sip==12.15.0
+scikit_learn==1.1.1
+torch==2.4.1
+trimesh==4.11.3
